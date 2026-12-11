@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手機版響應式排版</title>
+
+    <style>
+
+        /* 網頁基本設定 */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* 電腦版：三欄排列 */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 30px auto;
+        }
+
+        /* 卡片樣式 */
+        .card {
+            padding: 30px;
+            background-color: lightblue;
+            border: 2px solid #2196f3;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* 手機版：寬度 600px 以下變成一欄 */
+        @media (max-width: 600px) {
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>響應式三欄作品展示</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>作品一</h2>
+            <p>第一個作品展示區</p>
+        </div>
+
+        <div class="card">
+            <h2>作品二</h2>
+            <p>第二個作品展示區</p>
+        </div>
+
+        <div class="card">
+            <h2>作品三</h2>
+            <p>第三個作品展示區</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
